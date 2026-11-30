@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T15:36:35.003678+00:00",
+  "updated": "2026-11-30T16:30:02.828206+00:00",
   "conferences": [
     {
       "name": "ICRA",
@@ -34,22 +34,6 @@
       "confidence": "confirmed"
     },
     {
-      "name": "DARS",
-      "year": 2028,
-      "start": "2028-10-01",
-      "end": "2028-10-31",
-      "location": "TBD",
-      "confidence": "estimated"
-    },
-    {
-      "name": "MRS",
-      "year": 2027,
-      "start": "2027-01-01",
-      "end": "2027-12-31",
-      "location": "Grenada, Spain",
-      "confidence": "estimated"
-    },
-    {
       "name": "Humanoids",
       "year": 2026,
       "start": "2026-12-06",
@@ -60,56 +44,72 @@
     {
       "name": "RoboCup",
       "year": 2027,
-      "start": "2027-06-17",
+      "start": "2027-06-15",
       "end": "2027-06-21",
       "location": "Nuremberg, Germany",
       "confidence": "confirmed"
     },
     {
-      "name": "ICSR",
+      "name": "DARS",
       "year": 2026,
-      "start": "2026-10-01",
-      "end": "2026-10-31",
+      "start": "2026-10-26",
+      "end": "2026-10-29",
+      "location": "Tokyo, Japan",
+      "confidence": "confirmed"
+    },
+    {
+      "name": "MRS",
+      "year": 2027,
+      "start": "2027-12-01",
+      "end": "2027-12-03",
       "location": "TBD",
       "confidence": "estimated"
     },
     {
-      "name": "FSR",
+      "name": "ICSR",
+      "year": 2026,
+      "start": "2026-10-23",
+      "end": "2026-10-25",
+      "location": "Abu Dhabi, UAE",
+      "confidence": "estimated"
+    },
+    {
+      "name": "IEEE OCEANS",
       "year": 2027,
-      "start": "2027-01-01",
-      "end": "2027-12-31",
+      "start": "2027-06-21",
+      "end": "2027-06-24",
+      "location": "TBD",
+      "confidence": "estimated"
+    },
+    {
+      "name": "CASE",
+      "year": 2027,
+      "start": "2027-08-23",
+      "end": "2027-08-27",
       "location": "TBD",
       "confidence": "estimated"
     },
     {
       "name": "SSRR",
       "year": 2026,
-      "start": "2026-10-01",
-      "end": "2026-10-31",
+      "start": "2026-11-05",
+      "end": "2026-11-07",
       "location": "TBD",
       "confidence": "estimated"
     },
     {
-      "name": "CASE",
-      "year": 2026,
-      "start": "2026-08-01",
-      "end": "2026-08-31",
-      "location": "Munich, Germany",
-      "confidence": "estimated"
-    },
-    {
-      "name": "IEEE OCEANS",
+      "name": "FSR",
       "year": 2027,
-      "start": "2027-01-01",
-      "end": "2027-12-31",
+      "start": "2027-09-01",
+      "end": "2027-09-03",
       "location": "TBD",
       "confidence": "estimated"
     },
     {
       "name": "WAFR",
       "year": 2026,
-      "start": "2026-10-01",
-      "end": "2026-10-31",
+      "start": "2026-12-14",
+      "end": "2026-12-16",
       "location": "TBD",
       "confidence": "estimated"
     }
