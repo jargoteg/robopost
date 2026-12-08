@@ -1,35 +1,31 @@
-# Engagement lessons (auto-updated 2026-12-07)
+# Engagement lessons (auto-updated 2026-12-08)
 
-# Content Team Brief — Lessons Learned
+# Content Team: Lessons Learned Brief
 
 ## 1. Topic Performance
-**Over-performed:** Humanoid locomotion/navigation ("Learning Humanoid Navigation" — 12 likes, 3 reposts, 2 replies) and visually dramatic robot behavior (wheel-legged football: 3 likes). Relatable, high-concept robotics with clear visual payoff wins.
+**Over-performed:** Humanoid robots (navigation from human data: 17 total engagements), wheel-legged/hybrid locomotion, and multi-robot coordination. Accessible, visually dramatic robot behavior drives shares.
+**Under-performed:** Niche hardware papers (tendon hysteresis, orbital wrench control, bridge-climbing robots) — zero engagement across the board. Surgical/medical robotics showed modest curiosity but didn't convert.
 
-**Under-performed:** Niche hardware/sensor papers (tendon hysteresis, orbital wrench control, spinning drone), swarm logistics, and anything without strong figures (all auto-rejected). Abstract benchmarks and dense control theory consistently flatline.
+## 2. Hook Styles That Worked
+`bold_claim` produced the standout post (humanoid navigation, 17 engagements) and consistent mid-tier results. `curiosity_gap` performed steadily. `number_stat` and `tension` underdelivered — stats felt dry, tension hooks weren't provocative enough to earn reposts.
 
----
+## 3. Carousel vs Video
+Data is too sparse (only 2 videos) to conclude anything reliable. Neither video outperformed top carousels. **Test more video formats before drawing conclusions.**
 
-## 2. Hook Styles
-`bold_claim` produced the only breakout post. `curiosity_gap` earns occasional replies. `number_stat` and `tension` underperform consistently despite frequent use.
+### 3a. Hook Style Weighting
+| Hook | Avg. Total Engagements |
+|---|---|
+| `bold_claim` | ~3.1 |
+| `curiosity_gap` | ~1.8 |
+| `tension` | ~1.0 |
+| `number_stat` | ~0.9 |
 
-### 3a. Hook-Style Weighting (Recommended)
-| Hook | Avg. likes | Recommended weight |
-|---|---|---|
-| bold_claim | ~2.6 | **50%** |
-| curiosity_gap | ~1.0 | 25% |
-| tension | ~0.4 | 15% |
-| number_stat | ~0.3 | 10% |
+**Recommended weighting:** bold_claim 45% · curiosity_gap 30% · tension 15% · number_stat 10%
 
----
-
-## 3 / 3b. Carousel vs. Video & Thread vs. Single
-Videos (n=2) averaged near zero — too small a sample to conclude, but neither outperformed strong carousels. **Test more videos before scaling.**
-
-Threads (avg ~1.1 total engagements) modestly outperform singles (~0.7), driven mainly by replies. **Recommend 60/40 thread/single split.**
-
----
+### 3b. Bluesky Thread vs Single
+Threads average slightly more replies; singles slightly more likes/reposts. Difference is marginal. **Recommend 60/40 thread/single** — threads allow analysis depth that may compound over time.
 
 ## 4. Three Concrete Recommendations
-1. **Lead with humanoid/bipedal content and bold_claim hooks** — that's where the audience responds.
-2. **Gate papers harder on visual quality** — the rejection log confirms figure-poor content is dead on arrival.
-3. **A/B test one dedicated video post per week** with the same bold_claim hook to build a real video performance baseline.
+1. **Prioritize humanoid + locomotion papers** — this audience responds to robots doing things humans recognize (walking crowds, playing football).
+2. **Retire number_stat as a lead hook** — fold striking stats into `bold_claim` hooks instead.
+3. **A/B test one dedicated video post on a visually dramatic paper** — juggling/football footage should outperform carousels; the current video posts didn't leverage that advantage.
