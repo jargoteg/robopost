@@ -1,7 +1,7 @@
-# Community trends (updated 2026-12-12T05:13Z)
+# Community trends (updated 2026-12-12T21:39Z)
 
-The robotics community is buzzing across several fronts right now. The biggest conversation is skepticism versus hype: a viral post quoting research that domestic robots aren't ready for real-world environments (481 eng) is driving debate, with Rodney Brooks' long history of deflating field-wide optimism getting warm laughs (326 eng). Military humanoid robots are a hot secondary thread, sparked by China's air show reveal, with users split between fascination, deep skepticism about combat readiness, and ethical alarm about autonomous weapons. There's also genuine long-term bullishness, with multiple voices arguing robotics will dwarf the LLM moment over the next decade. Serve Robotics' Chicago bus shelter crash is surfacing real-world deployment reliability concerns. The "if it works there it works everywhere" fallacy post is gaining traction as a teachable moment.
+The robotics community is buzzing across several fronts right now. The biggest energy is around humanoid robots, with skepticism dominating: people are calling out the gap between hype and real-world readiness, sharing a widely-circulated piece on how the technology isn't ready for domestic environments, and poking fun at humanoid vacuum demos when Roombas already exist. Military humanoid robots are a heated sub-thread, sparked by China's air show reveal and Foundation's piece on autonomous machines in war spaces, with strong ethical pushback. Prof. Rodney Brooks continues to generate affectionate engagement for his long-running skepticism of the field. Self-driving and deployment context-specificity ("works here ≠ works everywhere") is drawing serious discussion. European robotics funding momentum from H1 2026 is getting quieter but steady attention.
 
-Events to note: AAMAS 2027 demo deadline is December 27, and Frosty Faustings Cyberbots bracket is live.
+Upcoming event to note: AAMAS 2027 demo submissions close December 27.
 
-Suggested post angle: Riff on the gap between humanoid robot demos and the Roomba, which has actually been in homes for 25 years. That contrast is landing well today.
+Suggested post angle: take the Serve Robotics Chicago bus-shelter crash and use it to ground the "simulation vs. reality" deployment gap debate with a concrete, recent example.
