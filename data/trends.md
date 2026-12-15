@@ -1,7 +1,7 @@
-# Community trends (updated 2026-12-14T03:21Z)
+# Community trends (updated 2026-12-15T00:41Z)
 
-The robotics community is buzzing across several fronts right now. The biggest undercurrent is long-term hype: a highly-engaged post argues robotics will dwarf the LLM moment over the next decade, sparking debate about timelines and readiness. Military humanoid robots are generating real friction, with China's air show demo and US Air Force Digit deployments prompting skepticism about combat viability and ethics. The gap between demos and reality is a recurring joke, particularly around humanoids struggling with tasks Roombas solved 25 years ago. Job displacement anxiety is simmering, tied to a 30,000-person layoff thread. The self-driving/robotics generalization problem ("if it works there it should work everywhere") is drawing strong practitioner pushback.
+The robotics community is buzzing across several fronts right now. The biggest undercurrent is long-term optimism about robotics eclipsing LLM hype, with multiple voices arguing the next decade belongs to physical AI. Military humanoid robots are generating real debate, particularly China's air show prototype and ethical concerns around autonomous combat systems. Job displacement anxiety is running hot, with layoffs in logistics and warehousing framing robots as the replacement, not the supplement. Faraday Future's pivot from EVs to robots is drawing skeptical eyebrows about valuation and viability. The "if it works there it works everywhere" self-driving post struck a nerve, sparking broader discussion about deployment assumptions in robotics generally.
 
-Events worth noting: Frosty Faustings XIX Cyberbots signup is high-engagement, and AAMAS 2027 demos deadline is December 27.
+Papers and demos getting traction include the Science Robotics viewpoint on active world manipulation and the IEEE soft continuum actuator study. AAMAS 2027 is an event people are flagging.
 
-A post that would land today: a sharp, practitioner-voiced take on why the humanoid robot military demos reveal more about geopolitical theater than actual battlefield readiness.
+A post angle that would land today: challenge or defend the "robotics will dwarf LLMs" claim with a specific technical milestone that still needs solving first.
