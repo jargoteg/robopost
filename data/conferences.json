@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:55:25.970146+00:00",
+  "updated": "2026-12-21T12:32:04.718406+00:00",
   "conferences": [
     {
       "name": "ICRA",
@@ -27,26 +27,26 @@
     },
     {
       "name": "CoRL",
-      "year": 2027,
-      "start": null,
-      "end": null,
-      "location": "TBA",
-      "confidence": "estimated"
+      "year": 2026,
+      "start": "2026-11-09",
+      "end": "2026-11-12",
+      "location": "Austin, TX, USA",
+      "confidence": "confirmed"
     },
     {
       "name": "DARS",
-      "year": 2028,
-      "start": null,
-      "end": null,
-      "location": "TBA",
-      "confidence": "estimated"
+      "year": 2026,
+      "start": "2026-10-26",
+      "end": "2026-10-29",
+      "location": "Tokyo, Japan",
+      "confidence": "confirmed"
     },
     {
       "name": "MRS",
-      "year": 2027,
-      "start": null,
-      "end": null,
-      "location": "Granada, Spain",
+      "year": 2026,
+      "start": "2026-10-01",
+      "end": "2026-10-03",
+      "location": "Munich, Germany",
       "confidence": "estimated"
     },
     {
@@ -64,6 +64,14 @@
       "end": "2027-06-21",
       "location": "Nuremberg, Germany",
       "confidence": "confirmed"
+    },
+    {
+      "name": "CASE",
+      "year": 2026,
+      "start": "2026-08-22",
+      "end": "2026-08-26",
+      "location": "Vienna, Austria",
+      "confidence": "estimated"
     }
   ]
 }
