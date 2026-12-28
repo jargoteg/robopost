@@ -1,29 +1,31 @@
-# Engagement lessons (auto-updated 2026-12-27)
+# Engagement lessons (auto-updated 2026-12-28)
 
-# Content Team — Lessons Learned Brief
+# Content Team – Lessons Learned Brief
 
 ## 1. Topic Performance
-**Over-performed:** Humanoid robots (navigation from human data: 12L/3R/2Re — clear outlier), wheel-legged/hybrid locomotion, and multi-robot coordination. Accessible, visually dramatic subjects win.
-**Under-performed:** Niche hardware papers (tendon hysteresis, orbital wrench control, bridge climbers) and anything requiring domain expertise to care about. Medical/surgical posts (ultrasound, soft surgical robot) showed modest signals only.
+**Over-performed:** Humanoid locomotion/navigation ("Learning Humanoid Navigation" – 12 likes, 3 reposts) and playful/spectacular demos ("Wheel-Legged Football" – 3 likes). Human-interest framing around recognizable robots wins.
+**Under-performed:** Niche hardware papers (tendon hysteresis, orbital wrench control, spinning drones) – mostly 0 engagement. Technical specificity without a relatable stakes statement flatlines.
 
 ## 2. Hook Styles That Worked
-`bold_claim` produced the highest peaks (humanoid walking post, wheel-legged football). `curiosity_gap` showed modest consistency. `number_stat` and `tension` underperformed — stats feel dry without context, tension hooks read as generic.
+**Bold_claim** produced the top two posts by far. **Curiosity_gap** showed modest but consistent reply activity. **Number_stat** and **tension** rarely broke zero likes.
 
 ## 3. Carousel vs. Video
-Data is too sparse (only 2 videos) to conclude. Neither video outperformed top carousels. No action yet — test 3–4 more videos before deciding.
+Data is too sparse (only 2 videos, both near-zero). Cannot conclude. **Test next:** 2–3 more videos before drawing inference.
 
-## 3a. Hook-Style Weighting (evidence-based)
-| Hook | Avg likes | Recommendation |
+## 3a. Hook-Style Weighting
+| Hook | Avg. Likes | Recommendation |
 |---|---|---|
-| bold_claim | ~2.6 | **50%** of posts |
-| curiosity_gap | ~1.0 | **25%** |
-| tension | ~0.5 | **15%** |
-| number_stat | ~0.4 | **10%** |
+| bold_claim | ~2.3 | **50% of posts** |
+| curiosity_gap | ~0.9 | 30% |
+| tension | ~0.4 | 15% |
+| number_stat | ~0.2 | 5% |
+
+Drop bare number_stat hooks unless the number is emotionally striking.
 
 ## 3b. Bluesky Thread vs. Single
-Threads average slightly more replies; singles slightly more likes. Difference is negligible at this sample size. Maintain **50/50** until n>50.
+Threads average slightly more replies; singles slightly more likes. Difference is negligible at this sample size. **Recommended holding split: 50/50.** Retest after 20 more posts.
 
 ## 4. Three Concrete Recommendations
-1. **Lead with humanoid/locomotion topics** — they demonstrably outperform niche hardware
-2. **Default to `bold_claim` hooks**; retire `number_stat` unless the number is genuinely shocking
-3. **A/B test one relatable real-world framing** ("a robot learned X from watching humans") against technical framing on identical topics — the humanoid navigation post suggests narrative framing drives outsized engagement
+1. **Lead with humanoid/bipedal content** – it demonstrably outperforms; prioritize papers with clear video footage.
+2. **Reframe number_stat hooks narratively** – never open with a bare percentage; attach human stakes ("33% better" → "touch sense closes a gap humans never noticed").
+3. **Reject figure-less papers earlier** – the rejection log is dominated by no-figure papers; add a figure-availability check before any drafting begins.
